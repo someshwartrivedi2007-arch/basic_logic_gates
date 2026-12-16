@@ -1,0 +1,271 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="bk_simulation_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="bk_simulation" />
+            <top_module name="glbl" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000 ns"></ZoomStartTime>
+      <ZoomEndTime time="142.266 ns"></ZoomEndTime>
+      <Cursor1Time time="42.006 ns"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="117"></NameColumnWidth>
+      <ValueColumnWidth column_width="74"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="62" />
+   <wvobject fp_name="/bk_simulation/DUT/A" type="array">
+      <obj_property name="ElementShortName">A[7:0]</obj_property>
+      <obj_property name="ObjectShortName">A[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/B" type="array">
+      <obj_property name="ElementShortName">B[7:0]</obj_property>
+      <obj_property name="ObjectShortName">B[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/C0" type="logic">
+      <obj_property name="ElementShortName">C0</obj_property>
+      <obj_property name="ObjectShortName">C0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/Sum" type="array">
+      <obj_property name="ElementShortName">Sum[7:0]</obj_property>
+      <obj_property name="ObjectShortName">Sum[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/C" type="array">
+      <obj_property name="ElementShortName">C[8:0]</obj_property>
+      <obj_property name="ObjectShortName">C[8:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G" type="array">
+      <obj_property name="ElementShortName">G[7:0]</obj_property>
+      <obj_property name="ObjectShortName">G[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P" type="array">
+      <obj_property name="ElementShortName">P[7:0]</obj_property>
+      <obj_property name="ObjectShortName">P[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G10" type="logic">
+      <obj_property name="ElementShortName">G10</obj_property>
+      <obj_property name="ObjectShortName">G10</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P10" type="logic">
+      <obj_property name="ElementShortName">P10</obj_property>
+      <obj_property name="ObjectShortName">P10</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G32" type="logic">
+      <obj_property name="ElementShortName">G32</obj_property>
+      <obj_property name="ObjectShortName">G32</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P32" type="logic">
+      <obj_property name="ElementShortName">P32</obj_property>
+      <obj_property name="ObjectShortName">P32</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G54" type="logic">
+      <obj_property name="ElementShortName">G54</obj_property>
+      <obj_property name="ObjectShortName">G54</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P54" type="logic">
+      <obj_property name="ElementShortName">P54</obj_property>
+      <obj_property name="ObjectShortName">P54</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G76" type="logic">
+      <obj_property name="ElementShortName">G76</obj_property>
+      <obj_property name="ObjectShortName">G76</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P76" type="logic">
+      <obj_property name="ElementShortName">P76</obj_property>
+      <obj_property name="ObjectShortName">P76</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G30" type="logic">
+      <obj_property name="ElementShortName">G30</obj_property>
+      <obj_property name="ObjectShortName">G30</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P30" type="logic">
+      <obj_property name="ElementShortName">P30</obj_property>
+      <obj_property name="ObjectShortName">P30</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G74" type="logic">
+      <obj_property name="ElementShortName">G74</obj_property>
+      <obj_property name="ObjectShortName">G74</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P74" type="logic">
+      <obj_property name="ElementShortName">P74</obj_property>
+      <obj_property name="ObjectShortName">P74</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G70" type="logic">
+      <obj_property name="ElementShortName">G70</obj_property>
+      <obj_property name="ObjectShortName">G70</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P70" type="logic">
+      <obj_property name="ElementShortName">P70</obj_property>
+      <obj_property name="ObjectShortName">P70</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G50" type="logic">
+      <obj_property name="ElementShortName">G50</obj_property>
+      <obj_property name="ObjectShortName">G50</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P50" type="logic">
+      <obj_property name="ElementShortName">P50</obj_property>
+      <obj_property name="ObjectShortName">P50</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G20" type="logic">
+      <obj_property name="ElementShortName">G20</obj_property>
+      <obj_property name="ObjectShortName">G20</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P20" type="logic">
+      <obj_property name="ElementShortName">P20</obj_property>
+      <obj_property name="ObjectShortName">P20</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G40" type="logic">
+      <obj_property name="ElementShortName">G40</obj_property>
+      <obj_property name="ObjectShortName">G40</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P40" type="logic">
+      <obj_property name="ElementShortName">P40</obj_property>
+      <obj_property name="ObjectShortName">P40</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G60" type="logic">
+      <obj_property name="ElementShortName">G60</obj_property>
+      <obj_property name="ObjectShortName">G60</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P60" type="logic">
+      <obj_property name="ElementShortName">P60</obj_property>
+      <obj_property name="ObjectShortName">P60</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/PG" type="array">
+      <obj_property name="ElementShortName">PG[7:0]</obj_property>
+      <obj_property name="ObjectShortName">PG[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/PP" type="array">
+      <obj_property name="ElementShortName">PP[7:0]</obj_property>
+      <obj_property name="ObjectShortName">PP[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/A" type="array">
+      <obj_property name="ElementShortName">A[7:0]</obj_property>
+      <obj_property name="ObjectShortName">A[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/B" type="array">
+      <obj_property name="ElementShortName">B[7:0]</obj_property>
+      <obj_property name="ObjectShortName">B[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/C0" type="logic">
+      <obj_property name="ElementShortName">C0</obj_property>
+      <obj_property name="ObjectShortName">C0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/Sum" type="array">
+      <obj_property name="ElementShortName">Sum[7:0]</obj_property>
+      <obj_property name="ObjectShortName">Sum[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/C" type="array">
+      <obj_property name="ElementShortName">C[8:0]</obj_property>
+      <obj_property name="ObjectShortName">C[8:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G" type="array">
+      <obj_property name="ElementShortName">G[7:0]</obj_property>
+      <obj_property name="ObjectShortName">G[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P" type="array">
+      <obj_property name="ElementShortName">P[7:0]</obj_property>
+      <obj_property name="ObjectShortName">P[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G10" type="logic">
+      <obj_property name="ElementShortName">G10</obj_property>
+      <obj_property name="ObjectShortName">G10</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P10" type="logic">
+      <obj_property name="ElementShortName">P10</obj_property>
+      <obj_property name="ObjectShortName">P10</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G32" type="logic">
+      <obj_property name="ElementShortName">G32</obj_property>
+      <obj_property name="ObjectShortName">G32</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P32" type="logic">
+      <obj_property name="ElementShortName">P32</obj_property>
+      <obj_property name="ObjectShortName">P32</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G54" type="logic">
+      <obj_property name="ElementShortName">G54</obj_property>
+      <obj_property name="ObjectShortName">G54</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P54" type="logic">
+      <obj_property name="ElementShortName">P54</obj_property>
+      <obj_property name="ObjectShortName">P54</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G76" type="logic">
+      <obj_property name="ElementShortName">G76</obj_property>
+      <obj_property name="ObjectShortName">G76</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P76" type="logic">
+      <obj_property name="ElementShortName">P76</obj_property>
+      <obj_property name="ObjectShortName">P76</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G30" type="logic">
+      <obj_property name="ElementShortName">G30</obj_property>
+      <obj_property name="ObjectShortName">G30</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P30" type="logic">
+      <obj_property name="ElementShortName">P30</obj_property>
+      <obj_property name="ObjectShortName">P30</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G74" type="logic">
+      <obj_property name="ElementShortName">G74</obj_property>
+      <obj_property name="ObjectShortName">G74</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P74" type="logic">
+      <obj_property name="ElementShortName">P74</obj_property>
+      <obj_property name="ObjectShortName">P74</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G70" type="logic">
+      <obj_property name="ElementShortName">G70</obj_property>
+      <obj_property name="ObjectShortName">G70</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P70" type="logic">
+      <obj_property name="ElementShortName">P70</obj_property>
+      <obj_property name="ObjectShortName">P70</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G50" type="logic">
+      <obj_property name="ElementShortName">G50</obj_property>
+      <obj_property name="ObjectShortName">G50</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P50" type="logic">
+      <obj_property name="ElementShortName">P50</obj_property>
+      <obj_property name="ObjectShortName">P50</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G20" type="logic">
+      <obj_property name="ElementShortName">G20</obj_property>
+      <obj_property name="ObjectShortName">G20</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P20" type="logic">
+      <obj_property name="ElementShortName">P20</obj_property>
+      <obj_property name="ObjectShortName">P20</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G40" type="logic">
+      <obj_property name="ElementShortName">G40</obj_property>
+      <obj_property name="ObjectShortName">G40</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P40" type="logic">
+      <obj_property name="ElementShortName">P40</obj_property>
+      <obj_property name="ObjectShortName">P40</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/G60" type="logic">
+      <obj_property name="ElementShortName">G60</obj_property>
+      <obj_property name="ObjectShortName">G60</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/P60" type="logic">
+      <obj_property name="ElementShortName">P60</obj_property>
+      <obj_property name="ObjectShortName">P60</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/PG" type="array">
+      <obj_property name="ElementShortName">PG[7:0]</obj_property>
+      <obj_property name="ObjectShortName">PG[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/bk_simulation/DUT/PP" type="array">
+      <obj_property name="ElementShortName">PP[7:0]</obj_property>
+      <obj_property name="ObjectShortName">PP[7:0]</obj_property>
+   </wvobject>
+</wave_config>

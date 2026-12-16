@@ -1,0 +1,9 @@
+Time resolution is 1 ps
+Time=0 A=05 B=03 C0=0 C=000001110 S=08
+Time=10000 A=0f B=01 C0=0 C=000011110 S=10
+Time=20000 A=0f B=0f C0=1 C=000011111 S=1f
+Time=30000 A=0a B=05 C0=1 C=000011111 S=10
+Time=40000 A=07 B=02 C0=0 C=000001100 S=09
+Time=50000 A=ff B=01 C0=0 C=111111110 S=00
+Time=60000 A=ff B=ff C0=1 C=111111111 S=ff
+$finish called at time : 70 ns : File "C:/Users/someshwar/basic_logic_gates/basic_logic_gates.srcs/sim_1/new/brent_kungger.v" Line 75

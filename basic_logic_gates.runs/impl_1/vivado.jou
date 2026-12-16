@@ -1,0 +1,24 @@
+#-----------------------------------------------------------
+# Vivado v2026.2 (64-bit)
+# SW Build 6713330 on Sat Nov 07 01:26:36 MST 2026
+# IP Build 6713107 on Fri Nov 06 12:30:50 MST 2026
+# SharedData Build 6713030 on Mon Nov 09 13:08:47 MST 2026
+# Start of session at: Wed Dec  9 22:42:54 2026
+# Process ID         : 21584
+# Current directory  : C:/Users/someshwar/basic_logic_gates/basic_logic_gates.runs/impl_1
+# Command line       : vivado.exe -log claverilog.vdi -applog -product Vivado -messageDb vivado.pb -mode batch -source claverilog.tcl -notrace
+# Log file           : C:/Users/someshwar/basic_logic_gates/basic_logic_gates.runs/impl_1/claverilog.vdi
+# Journal file       : C:/Users/someshwar/basic_logic_gates/basic_logic_gates.runs/impl_1\vivado.jou
+# Running On         : DESKTOP-8P34K4C
+# Platform           : Windows 11
+# Operating System   : 26300
+# Processor Detail   : 13th Gen Intel(R) Core(TM) i7-13650HX
+# CPU Frequency      : 2803 MHz
+# CPU Physical cores : 14
+# CPU Logical cores  : 20
+# Host memory        : 16873 MB
+# Swap memory        : 3087 MB
+# Total Virtual      : 19960 MB
+# Available Virtual  : 4692 MB
+#-----------------------------------------------------------
+source claverilog.tcl -notrace
