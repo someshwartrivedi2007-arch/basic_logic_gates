@@ -1,0 +1,31 @@
+# Xilinx Vivado generated project data and run outputs
+.Xil/
+*.cache/
+*.runs/
+*.hw/
+*.ip_user_files/
+*.sim/
+*.gen/
+
+# Vivado-generated logs, journals, and temporary files
+*.jou
+*.log
+*.str
+*.backup.*
+*.pb
+
+# Simulator-generated data and temporary output
+xsim.dir/
+*.wdb
+*.vcd
+*.vpd
+*.wlf
+
+# Operating system / editor files
+.DS_Store
+Thumbs.db
+.vscode/
+
+# IMPORTANT:
+# Do NOT ignore *.v, *.sv, *.xdc, *.wcfg, *.xpr, or exported PNG/JPG images.
+# These may be important project source, configuration, or documentation files.
